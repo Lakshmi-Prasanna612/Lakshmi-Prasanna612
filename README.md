@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Lakshmi-Prasanna612/Lakshmi-Prasanna612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Lakshmi Prasanna Anyalapu 👋  
+Embedded Systems Learner | ECE Graduate 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Current project: Time-Stamped Sensor Data Logger (Embedded C)  
+🧪 Working on RTC, UART & Sensor interfacing  
+📚 Learning: ARM7, Timers, Interrupts, Driver Development  
+💡 Portfolio focus: Real-Time Embedded Systems  
+
+---
+
+## 🛠 Tech
+Embedded C, C, LPC2129, RTC, UART,ADC,INTERRUPTS LCD, Timers, Keil, Proteus
+
+---
+
+## 📌 Projects (Pinned below)
+1. Time-Stamped Sensor Data Logger – RTC + UART + LCD  
+2. Real-Time Temperature Monitoring System  
+3. Infix to Postfix using Stack (C)
